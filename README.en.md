@@ -20,7 +20,7 @@ Current version: **1.0.7** (2026-11-20).
 |----------|---------|-------|
 | Windows 10/11 (x64) | [PlayAI-1.0.7-win-x64.zip](../../releases/download/v1.0.7/PlayAI-1.0.7-win-x64.zip) | Portable build — unzip and run |
 | Linux (x64) | [PlayAI-1.0.7-linux-x64.tar.gz](../../releases/download/v1.0.7/PlayAI-1.0.7-linux-x64.tar.gz) | Requires glibc ≥ 2.31 (Ubuntu 20.04+ / Debian 11+) |
-| macOS 12+ | *Coming soon* | Universal build (Intel / Apple Silicon); see [macOS install notes](MACOS_INSTALL.md) if Gatekeeper blocks it |
+| macOS 12+ | [PlayAI-1.0.7-macos-universal.zip](https://github.com/lishengting/PlayAI/releases/download/v1.0.7/PlayAI-1.0.7-macos-universal.zip) | Universal build (Intel / Apple Silicon); 124 MB exceeds Gitee's attachment limit, so the link points to GitHub; see [macOS install notes](MACOS_INSTALL.md) if Gatekeeper blocks it |
 | Android 8+ | [PlayAI-1.0.7-android-arm64.apk](https://github.com/lishengting/PlayAI/releases/download/v1.0.7/PlayAI-1.0.7-android-arm64.apk) | arm64; the 155 MB APK exceeds Gitee's 100 MB attachment limit, so it links to GitHub. Also available on Google Play / Huawei AppGallery |
 | iOS 14+ | App Store | |
 | HarmonyOS 6+ | Huawei AppGallery | |
