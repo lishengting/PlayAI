@@ -1,5 +1,7 @@
 # 玩AI · PlayAI
 
+[English](README.en.md)
+
 **在你自己设备上运行大模型的多模态 AI 对话工具。**
 
 本地推理，不联网也能用；对话内容不出本机。
@@ -12,18 +14,22 @@
 
 ## 下载
 
-> 🚧 **待发布** —— 首个版本尚未发布，下载矩阵将在 Release 页上线后补全。
+当前版本：**1.0.7**（2026-11-20）。
 
 | 平台 | 安装包 | 说明 |
 |------|-------|------|
-| Windows 10/11 (x64) | *待发布* | 免安装绿色版 / 安装程序 |
-| Linux (x64) | *待发布* | |
-| macOS 12+ | *待发布* | 通用版（Intel / Apple Silicon）；首次打开被系统拦下时见 [macOS 安装说明](MACOS_INSTALL.md) |
-| Android 8+ | *待发布* | 应用商店上架后提供商店链接 |
-| iOS 14+ | *待发布* | App Store 上架后提供链接 |
-| HarmonyOS 6+ | *待发布* | 华为应用市场 |
+| Windows 10/11 (x64) | [PlayAI-1.0.7-win-x64.zip](../../releases/download/v1.0.7/PlayAI-1.0.7-win-x64.zip) | 免安装绿色版，解压即用 |
+| Linux (x64) | [PlayAI-1.0.7-linux-x64.tar.gz](../../releases/download/v1.0.7/PlayAI-1.0.7-linux-x64.tar.gz) | 要求 glibc ≥ 2.31（Ubuntu 20.04+ / Debian 11+） |
+| macOS 12+ | *即将提供* | 通用版（Intel / Apple Silicon）；首次打开被系统拦下时见 [macOS 安装说明](MACOS_INSTALL.md) |
+| Android 8+ | [PlayAI-1.0.7-android-arm64.apk](../../releases/download/v1.0.7/PlayAI-1.0.7-android-arm64.apk) | 也可在 Google Play / 华为应用市场搜索「玩AI」安装 |
+| iOS 14+ | App Store 搜索「玩AI」 | |
+| HarmonyOS 6+ | 华为应用市场搜索「玩AI」 | |
 
-全部版本见 [Releases](../../releases) 页。
+校验和：[SHA256SUMS.txt](../../releases/download/v1.0.7/SHA256SUMS.txt)。全部版本见 [Releases](../../releases) 页。
+
+> 桌面版首次启动如被系统安全提示拦下：Windows 选「更多信息 → 仍要运行」；
+> macOS 见 [macOS 安装说明](MACOS_INSTALL.md)。安装包未做商业代码签名，
+> 提示属正常现象。
 
 ---
 
@@ -60,26 +66,14 @@ API 地址与密钥，费用由你与服务商结算，本软件不经手。
 | 平台 | 要求 |
 |------|------|
 | Windows | Windows 10/11 (x64)。免安装绿色版解压即用，无需额外组件 |
-| Linux | 见下 |
-| macOS | macOS 12+ |
+| Linux | glibc ≥ 2.31（Ubuntu 20.04+ / Debian 11+）。播放器库与 FFmpeg 均已随包，无需另装 |
+| macOS | macOS 12+（OuteTTS 语音合成需 13.4+） |
 | Android | Android 8+ |
 | iOS | iOS 14+ |
 | HarmonyOS | HarmonyOS 6+ |
 
-**Linux 需要先装一个系统库**（播放器组件 `media_kit` 依赖它，本仓库不随包分发）：
-
-```bash
-# Debian / Ubuntu
-sudo apt install libmpv2
-# Fedora
-sudo dnf install mpv-libs
-# Arch
-sudo pacman -S mpv
-```
-
-⚠ 需要提供 `libmpv.so.2` 的版本（mpv 0.37+）。较老的发行版（如 Ubuntu 22.04
-自带的 `libmpv1` 只有 `libmpv.so.1`）需要自行升级 mpv 或改用较新的发行版。
-其余依赖（GTK3、ALSA 等）桌面发行版通常已自带。
+Linux 包内已自带 `libmpv`、`libplacebo`、FFmpeg、ONNX Runtime 与全部推理引擎，
+**不需要** `apt install libmpv2`。其余依赖（GTK3、ALSA 等）桌面发行版通常已自带。
 
 ---
 
@@ -107,16 +101,9 @@ sudo pacman -S mpv
 支持 Vulkan / Metal 的 GPU 可加速本地推理。
 
 **Q：Linux 版启动报错找不到 `libmpv.so.2`？**
-装一下系统播放器库即可（本仓库不随包分发它）：
-
-```bash
-sudo apt install libmpv2        # Debian / Ubuntu
-```
-
-**Q：Linux 版语音合成（TTS）没有声音？**
-Linux 桌面端暂缺两个可选的本地语音组件，会自动退到系统自带的 espeak-ng：
-OuteTTS 声码器需要的 ONNX Runtime（`libonnxruntime.so`）与 Qwen3-TTS 引擎
-（`libqwen.so`）本仓库尚未在 Linux 上打通。其余功能不受影响。
+正常不会出现——libmpv 已随包放在 `lib/` 目录。请用包内的 `playai.sh`
+或 `PlayAI.desktop` 启动，不要直接运行 `lib/playai`：只有启动脚本会设置
+`LD_LIBRARY_PATH` 让动态库按包内路径解析。
 
 ---
 
@@ -151,14 +138,17 @@ metadata (XMP) that is always retained.`
 - **问题反馈**：请在本仓库的 Issues 区提交
 - **邮箱**：playai@yeah.net
 
-<!-- 收款码区（发布时启用；注意：仅仓库页面可见，App 内移动端不得出现）
+---
 
 ## 支持开发者
 
-如果这个软件对你有帮助，可以请我喝杯咖啡 ☕
+如果这个软件对你有帮助，可以请我喝杯咖啡 ☕ 金额随意，扫码即可。
 
-（微信 / 支付宝收款码待补）
--->
+| 微信支付 | 支付宝 |
+|:---:|:---:|
+| ![微信收款码](assets/donation/wechat-code.jpg) | ![支付宝收款码](assets/donation/alipay-code.jpg) |
+
+> 赞助完全自愿，不影响任何功能与更新。
 
 ---
 

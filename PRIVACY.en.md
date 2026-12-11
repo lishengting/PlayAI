@@ -1,7 +1,7 @@
 # PlayAI Privacy Policy
 
 **Effective date: 22 September 2026**
-**Last updated: 27 October 2026**
+**Last updated: 31 October 2026**
 
 This policy applies to all desktop and mobile versions of "PlayAI" (Chinese name
 玩AI, hereinafter "this software"). This software is developed and published by
@@ -17,11 +17,21 @@ you selected (see Section 4).
 
 ## 1. What we do not collect
 
-This software **has no account system, no server backend, and no analytics or
-crash-reporting components**. Specifically, it:
+This software **has no cloud account, no server backend, and no analytics or
+crash-reporting components**. "Users" are local profiles stored on your device;
+they are never uploaded and require no online sign-in.
 
-- does **not** collect device identifiers (IMEI, MAC address, advertising ID,
-  etc.), phone numbers, location, or contacts;
+On first launch the app shows a privacy notice. The main interface is entered
+only after you tap "Agree and continue"; tapping "Disagree and exit" closes the
+app. You can revisit the Privacy Policy and Terms of Service at any time under
+Settings → About.
+
+Specifically, it:
+
+- does **not** collect or upload device identifiers (IMEI, MAC address,
+  advertising ID, etc.), phone numbers, location, or contacts over the network.
+  If you voluntarily enter a phone number or nickname in a local profile, it is
+  stored **only on this device**;
 - does **not** collect usage behaviour, feature clicks, or time-on-screen
   telemetry;
 - does **not** upload your conversation content, attachments, generated output,
@@ -55,8 +65,12 @@ software.
 
 ## 3. Which system permissions are needed, and why
 
-This software requests a permission only when the corresponding feature is used.
-**Denying a permission does not affect the use of other features.**
+This software requests a permission **only after you actively tap the related
+feature**; it never prompts at launch, in the background, or on unrelated pages.
+Before the first microphone request, the app explains the permission name, the
+features it serves and its purpose in an in-app dialog; the system permission
+dialog appears only after you tap "Allow". **Denying a permission does not affect
+the use of other features.**
 
 | Permission | Platform | Purpose | Can be denied |
 |------------|----------|---------|---------------|
