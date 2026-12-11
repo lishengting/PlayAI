@@ -27,9 +27,10 @@ Current version: **1.0.7** (2026-11-20).
 
 Checksums: [SHA256SUMS.txt](../../releases/download/v1.0.7/SHA256SUMS.txt). See the [Releases](../../releases) page for all versions.
 
-> The desktop packages carry no commercial code-signing certificate. If Windows
-> SmartScreen or macOS Gatekeeper shows a warning on first launch, that is
-> expected: on Windows choose "More info → Run anyway"; on macOS see
+> If Windows SmartScreen shows a warning on first launch, choose
+> "More info → Run anyway". Since 1.0.7 the macOS build is signed with a
+> Developer ID and notarized by Apple, so it should open normally on a double
+> click; if Gatekeeper still blocks it, see
 > [macOS install notes](MACOS_INSTALL.md).
 
 ---
