@@ -27,9 +27,9 @@
 
 校验和：[SHA256SUMS.txt](../../releases/download/v1.0.7/SHA256SUMS.txt)。全部版本见 [Releases](../../releases) 页。
 
-> 桌面版首次启动如被系统安全提示拦下：Windows 选「更多信息 → 仍要运行」；
-> macOS 见 [macOS 安装说明](MACOS_INSTALL.md)。安装包未做商业代码签名，
-> 提示属正常现象。
+> 桌面版首次启动如被系统安全提示拦下：Windows 选「更多信息 → 仍要运行」。
+> macOS 版自 1.0.7 起已用 Developer ID 签名并通过 Apple 公证，正常应可直接
+> 双击打开；若仍被拦下，见 [macOS 安装说明](MACOS_INSTALL.md)。
 
 ---
 
