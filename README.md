@@ -146,7 +146,7 @@ metadata (XMP) that is always retained.`
 
 | 微信支付 | 支付宝 |
 |:---:|:---:|
-| ![微信收款码](assets/donation/wechat-code.jpg) | ![支付宝收款码](assets/donation/alipay-code.jpg) |
+| ![微信收款码](assets/donation/wechat-code.png) | ![支付宝收款码](assets/donation/alipay-code.png) |
 
 > 赞助完全自愿，不影响任何功能与更新。
 

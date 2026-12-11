@@ -150,7 +150,7 @@ appreciated — just scan one of the codes.
 
 | WeChat Pay | Alipay |
 |:---:|:---:|
-| ![WeChat Pay QR](assets/donation/wechat-code.jpg) | ![Alipay QR](assets/donation/alipay-code.jpg) |
+| ![WeChat Pay QR](assets/donation/wechat-code.png) | ![Alipay QR](assets/donation/alipay-code.png) |
 
 > Donations are entirely voluntary and do not affect any feature or update.
 
