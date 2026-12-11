@@ -21,7 +21,7 @@
 | Windows 10/11 (x64) | [PlayAI-1.0.7-win-x64.zip](../../releases/download/v1.0.7/PlayAI-1.0.7-win-x64.zip) | 免安装绿色版，解压即用 |
 | Linux (x64) | [PlayAI-1.0.7-linux-x64.tar.gz](../../releases/download/v1.0.7/PlayAI-1.0.7-linux-x64.tar.gz) | 要求 glibc ≥ 2.31（Ubuntu 20.04+ / Debian 11+） |
 | macOS 12+ | *即将提供* | 通用版（Intel / Apple Silicon）；首次打开被系统拦下时见 [macOS 安装说明](MACOS_INSTALL.md) |
-| Android 8+ | [PlayAI-1.0.7-android-arm64.apk](../../releases/download/v1.0.7/PlayAI-1.0.7-android-arm64.apk) | 也可在 Google Play / 华为应用市场搜索「玩AI」安装 |
+| Android 8+ | [PlayAI-1.0.7-android-arm64.apk](https://github.com/lishengting/PlayAI/releases/download/v1.0.7/PlayAI-1.0.7-android-arm64.apk) | arm64；包体 155 MB 超出 Gitee 附件 100 MB 上限，故直链走 GitHub。也可在 Google Play / 华为应用市场搜索「玩AI」安装 |
 | iOS 14+ | App Store 搜索「玩AI」 | |
 | HarmonyOS 6+ | 华为应用市场搜索「玩AI」 | |
 
