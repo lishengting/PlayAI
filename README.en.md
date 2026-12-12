@@ -149,6 +149,10 @@ Under China's *Measures for Labelling AI-Generated Synthetic Content* (effective
 If this app has been useful to you, you can buy me a coffee ☕ Any amount is
 appreciated — just scan one of the codes.
 
+Your support is what keeps this project going. Feel free to mention any feature
+request in the payment note; I will prioritize them according to the level of
+support.
+
 | WeChat Pay | Alipay |
 |:---:|:---:|
 | ![WeChat Pay QR](assets/donation/wechat-code.png) | ![Alipay QR](assets/donation/alipay-code.png) |
